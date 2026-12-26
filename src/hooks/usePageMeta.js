@@ -1,16 +1,34 @@
 import { useEffect } from "react";
+import { useLocation } from "react-router-dom";
 
-const BASE = "SGNG & Associates (I) | Best Chartered Accountant Delhi | CPA India | Trusted CA";
+const SITE = "https://www.sgng.in";
+const BRAND = "SGNG & Associates (I)";
+const HOME_TITLE = "Chartered Accountants in Vasant Vihar, New Delhi | SGNG & Associates (I)";
 
-export default function usePageMeta(title, description) {
+function setAttr(selector, attr, value) {
+  const el = document.querySelector(selector);
+  if (el) el.setAttribute(attr, value);
+}
+
+export default function usePageMeta(title, description, { noindex = false } = {}) {
+  const { pathname } = useLocation();
+
   useEffect(() => {
-    document.title = title ? `${title} – ${BASE}` : BASE;
+    const fullTitle = title ? `${title} | ${BRAND}` : HOME_TITLE;
+    const path = pathname === "/" ? "/" : pathname.replace(/\/+$/, "");
+    const url = `${SITE}${path}`;
 
-    const meta = document.querySelector('meta[name="description"]');
-    if (meta && description) meta.setAttribute("content", description);
+    document.title = fullTitle;
+    setAttr('link[rel="canonical"]', "href", url);
+    setAttr('meta[property="og:url"]', "content", url);
+    setAttr('meta[property="og:title"]', "content", fullTitle);
+    setAttr('meta[name="twitter:title"]', "content", fullTitle);
+    setAttr('meta[name="robots"]', "content", noindex ? "noindex, follow" : "index, follow");
 
-    return () => {
-      document.title = BASE;
-    };
-  }, [title, description]);
+    if (description) {
+      setAttr('meta[name="description"]', "content", description);
+      setAttr('meta[property="og:description"]', "content", description);
+      setAttr('meta[name="twitter:description"]', "content", description);
+    }
+  }, [title, description, noindex, pathname]);
 }

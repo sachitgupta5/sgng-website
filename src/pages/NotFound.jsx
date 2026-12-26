@@ -3,7 +3,7 @@ import { Home, ArrowLeft } from "lucide-react";
 import usePageMeta from "../hooks/usePageMeta";
 
 export default function NotFound() {
-  usePageMeta("Page Not Found");
+  usePageMeta("Page Not Found", undefined, { noindex: true });
 
   return (
     <main className="flex min-h-[70vh] flex-col items-center justify-center px-4 text-center">

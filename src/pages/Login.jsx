@@ -1,7 +1,9 @@
 import { useState } from "react";
 import { Lock, Mail, Eye, EyeOff } from "lucide-react";
+import usePageMeta from "../hooks/usePageMeta";
 
 export default function Login() {
+  usePageMeta("Team Login", undefined, { noindex: true });
   const [showPassword, setShowPassword] = useState(false);
 
   return (

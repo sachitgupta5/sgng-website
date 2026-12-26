@@ -723,7 +723,7 @@ const allSlugs = Object.keys(serviceData);
 export default function ServiceDetail() {
   const { slug } = useParams();
   const service = serviceData[slug];
-  usePageMeta(service?.title, service?.tagline);
+  usePageMeta(service?.title ?? "Service Not Found", service?.tagline, { noindex: !service });
 
   if (!service) {
     return (

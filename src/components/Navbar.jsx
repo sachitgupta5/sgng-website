@@ -27,26 +27,20 @@ const industryLinks = [
 }));
 
 const serviceLinks = [
-  "Business Setup Advisory",
-  "Transaction Advisory",
-  "Taxation & Regulatory Services",
-  "Audit & Assurance Services",
-  "Non-Core Process Outsourcing",
-  "Forensic Accounting and Fraud Detection",
-  "GST Related Services",
-  "Business Automation & AI Advisory",
-  "Internal Financial Controls (IFC)",
-  "Internal Audit",
-  "Book Keeping & Accounting Services",
-  "Physical Verification",
-  "Startup Services",
-].map((name) => ({
-  label: name,
-  to: `/services/${name
-    .toLowerCase()
-    .replace(/[()]/g, "")
-    .replace(/[\s/&]+/g, "-")}`,
-}));
+  ["Business Setup Advisory", "business-setup-advisory"],
+  ["Transaction Advisory", "transaction-advisory"],
+  ["Taxation & Regulatory Services", "taxation-regulatory-services"],
+  ["Audit & Assurance Services", "audit-assurance-services"],
+  ["Non-Core Process Outsourcing", "non-core-process-outsourcing"],
+  ["Forensic Accounting and Fraud Detection", "forensic-accounting"],
+  ["GST Related Services", "gst-related-services"],
+  ["Business Automation & AI Advisory", "business-automation-ai-advisory"],
+  ["Internal Financial Controls (IFC)", "internal-financial-controls"],
+  ["Internal Audit", "internal-audit"],
+  ["Book Keeping & Accounting Services", "book-keeping-accounting"],
+  ["Physical Verification", "physical-verification"],
+  ["Startup Services", "startup-services"],
+].map(([label, slug]) => ({ label, to: `/services/${slug}` }));
 
 /* ------------------------------------------------------------------ */
 /*  Desktop Dropdown — premium cream panel with gold accents           */

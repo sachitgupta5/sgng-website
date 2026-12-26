@@ -17,14 +17,14 @@ const quickLinks = [
 ];
 
 const serviceLinks = [
-  { name: "Business Setup Advisory", path: "/services" },
-  { name: "Taxation & Regulatory Services", path: "/services" },
-  { name: "Audit & Assurance Services", path: "/services" },
-  { name: "Forensic Accounting", path: "/services" },
-  { name: "GST Services", path: "/services" },
-  { name: "Internal Audit", path: "/services" },
-  { name: "Bookkeeping Services", path: "/services" },
-  { name: "Startup Services", path: "/services" },
+  { name: "Business Setup Advisory", path: "/services/business-setup-advisory" },
+  { name: "Taxation & Regulatory Services", path: "/services/taxation-regulatory-services" },
+  { name: "Audit & Assurance Services", path: "/services/audit-assurance-services" },
+  { name: "Forensic Accounting", path: "/services/forensic-accounting" },
+  { name: "GST Services", path: "/services/gst-related-services" },
+  { name: "Internal Audit", path: "/services/internal-audit" },
+  { name: "Bookkeeping Services", path: "/services/book-keeping-accounting" },
+  { name: "Startup Services", path: "/services/startup-services" },
 ];
 
 const industryLinks = [
