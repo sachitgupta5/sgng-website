@@ -3,7 +3,7 @@ import { useLocation } from "react-router-dom";
 
 const SITE = "https://www.sgng.in";
 const BRAND = "SGNG & Associates (I)";
-const HOME_TITLE = "Chartered Accountants in Vasant Vihar, New Delhi | SGNG & Associates (I)";
+const HOME_TITLE = "Chartered Accountants in Green Park, New Delhi | SGNG & Associates (I)";
 
 function setAttr(selector, attr, value) {
   const el = document.querySelector(selector);
