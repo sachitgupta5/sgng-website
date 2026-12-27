@@ -11,7 +11,7 @@ const serviceData = {
       'Common Area Maintenance (CAM) audit by Chartered Accountants: cost verification, apportionment, reconciliation and reporting for corporate business centres, retail malls and RWAs.',
     tagline: 'Independent verification of common area costs, apportionment and recoveries.',
     overview:
-      'A CAM audit checks whether the common area maintenance charges billed to occupants match the costs actually incurred and the terms of the lease or maintenance agreement. We work with corporate business centres, retail malls and resident welfare associations (RWAs) to verify costs, test how they are shared, and report the result clearly.',
+      'A CAM audit checks whether the common area maintenance charges billed to occupants match the costs actually incurred and the terms of the lease or maintenance agreement. We work with corporate business centres, retail malls and resident welfare associations (RWAs) to verify costs, test how they are shared, and report the result clearly. CAM audit is an area of specialisation for our firm, and our team brings hands-on experience of CAM costs, area statements and occupant-wise recoveries.',
     sections: [
       { heading: 'Cost Verification', items: ['Vouching of CAM expenses to invoices and contracts', 'Review of housekeeping, security and facility management costs', 'Electricity, diesel generator and HVAC cost checks', 'Identification of capital or excluded items charged to CAM'] },
       { heading: 'Apportionment Review', items: ['Verification of leasable and occupied area', 'Recalculation of each occupant’s share', 'Treatment of vacant units', 'Review of caps, exclusions and management fees'] },
@@ -22,7 +22,7 @@ const serviceData = {
     ],
     faqs: [
       { q: 'What is a CAM audit?', a: 'It is an independent review of common area maintenance charges. It checks that the costs are genuine, allowed by the agreement, and shared correctly between occupants.' },
-      { q: 'Is a CAM audit mandatory?', a: 'The requirement generally comes from the lease or maintenance agreement rather than from a specific law. Many agreements give occupants a right to audited CAM statements, so the wording of yours should be checked first.' },
+      { q: 'Is a CAM audit mandatory?', a: 'The requirement generally comes from the lease or maintenance agreement rather than from a specific law. Many agreements give occupants a right to audited CAM statements, so the wording of yours should be checked first. An RWA may separately need its annual accounts audited under its registration law or bye-laws, which is different from a CAM audit.' },
       { q: 'What documents are needed?', a: 'Usually the lease or maintenance agreements, area statement, CAM ledger, vendor contracts and invoices, utility bills, and the CAM invoices raised on occupants.' },
       { q: 'Who do you carry out CAM audits for?', a: 'Corporate business centres, retail malls and resident welfare associations (RWAs). We do not take up CAM audits for individual landlords.' },
     ],
