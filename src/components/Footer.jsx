@@ -18,6 +18,7 @@ const quickLinks = [
 
 const serviceLinks = [
   { name: "CAM Audit", path: "/services/cam-audit" },
+  { name: "CAM Charges: GST & TDS Guide", path: "/services/cam-charges-gst-tds" },
   { name: "FEMA & RBI Compliance", path: "/services/fema-rbi-compliance" },
   { name: "International Business Setup", path: "/services/international-business-setup" },
   { name: "Business Setup Advisory", path: "/services/business-setup-advisory" },

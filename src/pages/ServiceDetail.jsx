@@ -12,6 +12,7 @@ const serviceData = {
     tagline: 'Independent verification of common area costs, apportionment and recoveries.',
     overview:
       'A CAM audit checks whether the common area maintenance charges billed to occupants match the costs actually incurred and the terms of the lease or maintenance agreement. We work with corporate business centres, retail malls and resident welfare associations (RWAs) to verify costs, test how they are shared, and report the result clearly. We are leading CAM experts, and our team brings hands-on experience of CAM costs, area statements and occupant-wise recoveries.',
+    link: { to: '/services/cam-charges-gst-tds', label: 'Read our guide to GST, TDS and SAC code on CAM charges' },
     sections: [
       { heading: 'Cost Verification', items: ['Vouching of CAM expenses to invoices and contracts', 'Review of housekeeping, security and facility management costs', 'Electricity, diesel generator and HVAC cost checks', 'Identification of capital or excluded items charged to CAM'] },
       { heading: 'Apportionment Review', items: ['Verification of leasable and occupied area', 'Recalculation of each occupant’s share', 'Treatment of vacant units', 'Review of caps, exclusions and management fees'] },
@@ -25,6 +26,32 @@ const serviceData = {
       { q: 'Is a CAM audit mandatory?', a: 'The requirement generally comes from the lease or maintenance agreement rather than from a specific law. Many agreements give occupants a right to audited CAM statements, so the wording of yours should be checked first. An RWA may separately need its annual accounts audited under its registration law or bye-laws, which is different from a CAM audit.' },
       { q: 'What documents are needed?', a: 'Usually the lease or maintenance agreements, area statement, CAM ledger, vendor contracts and invoices, utility bills, and the CAM invoices raised on occupants.' },
       { q: 'Who do you carry out CAM audits for?', a: 'Corporate business centres, retail malls and resident welfare associations (RWAs). We do not take up CAM audits for individual landlords.' },
+    ],
+  },
+  'cam-charges-gst-tds': {
+    title: 'CAM Charges: GST, TDS, SAC Code & Calculation',
+    ctaName: 'a review of your CAM charges',
+    metaTitle: 'CAM Charges: GST Rate, TDS, SAC Code & Calculation',
+    metaDescription:
+      'How common area maintenance (CAM) charges are calculated and taxed in India: 18% GST, TDS at 1% or 2%, SAC code and the Rs 7,500 limit for RWAs.',
+    tagline: 'How CAM charges are worked out, and which taxes apply to them.',
+    overview:
+      'Common area maintenance (CAM) charges are what occupants pay towards shared costs such as housekeeping, security, lifts and power back-up. They are usually billed separately from rent, and that matters: GST generally applies at 18%, while TDS (tax the payer deducts before paying) is normally at the lower contractor rate and not the rent rate. This guide explains the calculation and the tax treatment for business centres, retail malls and resident welfare associations (RWAs).',
+    link: { to: '/services/cam-audit', label: 'See what a CAM audit covers' },
+    sections: [
+      { heading: 'How CAM Is Calculated', items: ['Add up the common area costs the agreement allows', 'Remove excluded items, such as capital work, if the agreement says so', 'Divide by the total area to get a rate per square foot', 'Multiply by the area of each occupant', 'At year end, compare the advance collected with the actual cost'] },
+      { heading: 'Worked Example', items: ['Yearly CAM cost Rs 12,00,000 for 20,000 sq ft, which is Rs 60 per sq ft', 'An occupant with 2,000 sq ft pays Rs 1,20,000 a year, or Rs 10,000 a month', 'GST at 18% on Rs 10,000 is Rs 1,800, so the monthly bill is Rs 11,800', 'A company deducting TDS at 2% on Rs 10,000 deducts Rs 200 and pays Rs 11,600'] },
+      { heading: 'GST on CAM', items: ['Generally 18% on commercial CAM charges', 'Electricity billed with maintenance is normally taxed at the same rate as the maintenance', 'Electricity recovered at the exact amount charged by the supply company can be left out of the taxable value', 'RWAs have a separate Rs 7,500 exemption, explained below'] },
+      { heading: 'SAC Code', items: ['SAC is the service code shown on a GST invoice. HSN codes are for goods', '9995 was accepted in a 2025 West Bengal advance ruling on maintenance charges collected from occupants', '9972, the code for renting property, may fit where maintenance is part of a single rental supply', 'The right code depends on who provides the service and what the agreement says'] },
+      { heading: 'TDS on CAM', items: ['Normally treated as a contractor payment under section 393(1) of the Income-tax Act, 2025 (earlier section 194C)', '1% if the payee is an individual or HUF (Hindu undivided family), 2% for others', 'No TDS if a single payment is up to Rs 30,000 and the total for the year is up to Rs 1,00,000', 'If maintenance is built into one rent figure, the 10% rent rate may apply'] },
+      { heading: 'What to Check on a CAM Bill', items: ['The area used matches the agreement', 'Rent and CAM are shown separately', 'Electricity is billed at actual cost or taxed correctly', 'The SAC code and GST rate are shown', 'The year-end adjustment has been given'] },
+    ],
+    faqs: [
+      { q: 'What is the GST rate on CAM charges?', a: 'Generally 18% for commercial property. For an RWA, charges to its own members are exempt up to Rs 7,500 per member per month.' },
+      { q: 'What is the TDS rate on common area maintenance charges?', a: 'Normally 2% where the payee is a company or firm, and 1% where it is an individual or HUF. The Delhi High Court has held that CAM charges paid separately from rent are payments for a service and not rent (CIT (TDS) v. Liberty Retail Revolutions Ltd., 2025). In February 2026 the Supreme Court declined to interfere in a similar case.' },
+      { q: 'When does an RWA have to charge GST on maintenance?', a: 'When its yearly turnover is above Rs 20 lakh and the charge is above Rs 7,500 per member per month. The government’s 2019 circular says GST then applies to the full amount and not only the excess. A person who owns two flats gets the limit for each flat.' },
+      { q: 'Is GST charged on electricity recovered from occupants?', a: 'If electricity is supplied along with renting or maintenance, it is normally taxed like the main service, even if billed separately. If the owner or RWA recovers only what the electricity company charged, it can be treated as a pure agent (someone who only passes on a cost) and the amount is left out of the taxable value.' },
+      { q: 'Are CAM charges the same as rent?', a: 'No. Rent is paid for using the space. CAM is paid for running and maintaining the shared areas. Keeping the two separate in the agreement and on the invoice helps support the correct tax treatment.' },
     ],
   },
   'fema-rbi-compliance': {
