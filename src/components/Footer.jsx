@@ -130,7 +130,7 @@ function Footer() {
               <li className="flex items-start gap-3 text-sm text-primary-100/60">
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-accent-500" />
                 <span>
-                  LGF, V-15, Block V, Green Park Extension,
+                  LGF, V-15, Block V, Green Park,
                   <br />
                   New Delhi - 110016
                 </span>
