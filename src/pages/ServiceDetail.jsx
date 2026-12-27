@@ -11,7 +11,7 @@ const serviceData = {
       'Common Area Maintenance (CAM) audit by Chartered Accountants: cost verification, apportionment, reconciliation and reporting for corporate business centres, retail malls and RWAs.',
     tagline: 'Independent verification of common area costs, apportionment and recoveries.',
     overview:
-      'A CAM audit checks whether the common area maintenance charges billed to occupants match the costs actually incurred and the terms of the lease or maintenance agreement. We work with corporate business centres, retail malls and resident welfare associations (RWAs) to verify costs, test how they are shared, and report the result clearly. CAM audit is an area of specialisation for our firm, and our team brings hands-on experience of CAM costs, area statements and occupant-wise recoveries.',
+      'A CAM audit checks whether the common area maintenance charges billed to occupants match the costs actually incurred and the terms of the lease or maintenance agreement. We work with corporate business centres, retail malls and resident welfare associations (RWAs) to verify costs, test how they are shared, and report the result clearly. We are leading CAM experts, and our team brings hands-on experience of CAM costs, area statements and occupant-wise recoveries.',
     sections: [
       { heading: 'Cost Verification', items: ['Vouching of CAM expenses to invoices and contracts', 'Review of housekeeping, security and facility management costs', 'Electricity, diesel generator and HVAC cost checks', 'Identification of capital or excluded items charged to CAM'] },
       { heading: 'Apportionment Review', items: ['Verification of leasable and occupied area', 'Recalculation of each occupant’s share', 'Treatment of vacant units', 'Review of caps, exclusions and management fees'] },
@@ -33,7 +33,7 @@ const serviceData = {
     metaTitle: 'FEMA & RBI Compliance Services in Delhi: FC-GPR, FLA, ODI',
     metaDescription:
       'FEMA and RBI compliance by Chartered Accountants in Green Park, New Delhi: FC-GPR, FC-TRS, FLA return, ODI and APR reporting, ECB, delayed filings and compounding.',
-    tagline: 'Foreign investment, overseas investment and RBI reporting, filed correctly and on time.',
+    tagline: 'Support with foreign investment, overseas investment and RBI reporting.',
     overview:
       'Money that moves into or out of India as investment or borrowing usually brings a reporting duty under the Foreign Exchange Management Act, 1999. We help companies, LLPs, investors and NRIs structure these transactions, complete the filings through their authorised dealer bank, and correct past delays.',
     sections: [
