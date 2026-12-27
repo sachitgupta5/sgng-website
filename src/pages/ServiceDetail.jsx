@@ -37,31 +37,17 @@ const serviceData = {
     overview:
       'Money that moves into or out of India as investment or borrowing usually brings a reporting duty under the Foreign Exchange Management Act, 1999. We help companies, LLPs, investors and NRIs structure these transactions, complete the filings through their authorised dealer bank, and correct past delays.',
     sections: [
-      { heading: 'Foreign Investment into India', items: ['Entry route and sectoral cap review', 'FC-GPR for issue of shares', 'FC-TRS for transfer of shares', 'Pricing and valuation requirements'] },
-      { heading: 'Overseas Investment from India', items: ['ODI and OPI classification', 'Form FC and UIN through the AD bank', 'Annual Performance Report (APR)', 'Step-down subsidiary review'] },
-      { heading: 'Annual & Periodic Returns', items: ['FLA return', 'APR for overseas entities', 'Compliance calendar for each entity', 'Downstream investment reporting (Form DI)'] },
-      { heading: 'Borrowing & Remittances', items: ['External commercial borrowing (ECB) reporting', 'Forms 145 and 146 (earlier 15CA and 15CB)', 'Liberalised Remittance Scheme advisory', 'Repatriation for NRIs'] },
-      { heading: 'Delays & Contraventions', items: ['Review of missed or incorrect filings', 'Late submission fee computation', 'Compounding applications', 'Replies to AD bank and RBI queries'] },
+      { heading: 'Foreign Investment into India', items: ['Entry route and sectoral cap review', 'FC-GPR: reporting shares issued to a foreign investor', 'FC-TRS: reporting shares transferred between a resident and a non-resident', 'Pricing and valuation requirements'] },
+      { heading: 'Overseas Investment from India', items: ['ODI and OPI classification', 'Form FC: reporting money invested in a foreign company', 'APR: yearly report on how the overseas company performed', 'Step-down subsidiary review'] },
+      { heading: 'Annual & Periodic Returns', items: ['FLA return: yearly statement of foreign investment received and held abroad', 'Form DI: reporting investment by a foreign-owned Indian company in another Indian company', 'Compliance calendar for each entity'] },
+      { heading: 'Borrowing & Remittances', items: ['ECB forms: registering and reporting loans from foreign lenders', 'Forms 145 and 146 (earlier 15CA and 15CB): tax declaration and CA certificate for payments abroad', 'Liberalised Remittance Scheme advisory', 'Repatriation for NRIs'] },
+      { heading: 'Delays & Contraventions', items: ['Review of missed or incorrect filings', 'Late submission fee computation', 'Compounding: settling a FEMA contravention with RBI', 'Replies to AD bank and RBI queries'] },
       { heading: 'Who We Work With', items: ['Indian companies with foreign investors', 'Foreign companies with Indian subsidiaries', 'Startups raising funds from abroad', 'NRIs and resident individuals'] },
     ],
-    formGuide: {
-      heading: 'What Each Form Is For',
-      intro: 'A plain guide to the forms you are most likely to hear about.',
-      forms: [
-        { name: 'FC-GPR', full: 'Foreign Currency – Gross Provisional Return', purpose: 'Tells RBI that an Indian company has issued shares to a foreign investor.', due: 'Within 30 days of allotting the shares' },
-        { name: 'FC-TRS', full: 'Foreign Currency – Transfer of Shares', purpose: 'Reports the sale or transfer of an Indian company’s shares between a resident and a non-resident.', due: 'Within 60 days of the transfer or the payment, whichever is earlier' },
-        { name: 'FLA Return', full: 'Foreign Liabilities and Assets', purpose: 'A yearly statement of the foreign investment an Indian entity has received and the investments it holds abroad.', due: '15 July every year' },
-        { name: 'Form FC', full: 'Overseas investment form', purpose: 'Reports an investment from India into a foreign company and obtains its Unique Identification Number (UIN).', due: 'Before or at the time of sending the investment' },
-        { name: 'APR', full: 'Annual Performance Report', purpose: 'Tells RBI each year how your overseas company has performed.', due: '31 December every year' },
-        { name: 'Form DI', full: 'Downstream Investment', purpose: 'Reports an investment made in another Indian company by an Indian company that is itself foreign owned or controlled.', due: 'Within 30 days of allotment' },
-        { name: 'Form ECB 1 & ECB 2', full: 'External Commercial Borrowing', purpose: 'ECB 1 registers a loan from a foreign lender and obtains its loan registration number. ECB 2 reports the money drawn and repaid.', due: 'ECB 1 before drawing the loan; ECB 2 within 7 days of the month-end' },
-        { name: 'Form 145 & 146', full: 'Earlier Form 15CA & 15CB', purpose: 'Form 145 is the sender’s tax declaration for a payment abroad. Form 146 is the Chartered Accountant’s certificate supporting it, where required.', due: 'Before the bank sends the payment' },
-      ],
-    },
     faqs: [
-      { q: 'Our company has a foreign shareholder. Which forms apply to us?', a: 'Usually FC-GPR when shares are issued to the investor, FC-TRS if shares are later transferred between a resident and a non-resident, and the FLA return every year.' },
+      { q: 'Our company has a foreign shareholder. Which forms apply to us?', a: 'Usually FC-GPR within 30 days of allotting shares to the investor, FC-TRS within 60 days if shares are later transferred between a resident and a non-resident, and the FLA return by 15 July every year.' },
       { q: 'Is the FLA return needed if there was no new investment this year?', a: 'Yes, if foreign investment or overseas investment was still outstanding on 31 March.' },
-      { q: 'We own a company abroad. What must we file in India?', a: 'Form FC when you invest and the Annual Performance Report every year. An Indian company or LLP usually files the FLA return as well.' },
+      { q: 'We own a company abroad. What must we file in India?', a: 'Form FC when you invest and the Annual Performance Report by 31 December every year. An Indian company or LLP usually files the FLA return as well.' },
       { q: 'What if a filing was missed?', a: 'Many reporting delays can be regularised by filing late with a late submission fee. Other contraventions may need compounding. The right route depends on the facts and the length of the delay.' },
     ],
   },
@@ -903,29 +889,6 @@ export default function ServiceDetail() {
           </div>
         </div>
       </section>
-
-      {/* Form guide */}
-      {service.formGuide && (
-        <section className="bg-white pt-12 sm:pt-16">
-          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-            <h2 className="font-serif text-3xl font-bold text-primary-900 sm:text-4xl">
-              {service.formGuide.heading}
-            </h2>
-            <div className="mt-2 h-1 w-16 rounded bg-accent-500" />
-            <p className="mt-6 text-lg text-primary-700/80">{service.formGuide.intro}</p>
-            <div className="mt-8 grid gap-6 md:grid-cols-2">
-              {service.formGuide.forms.map((form) => (
-                <div key={form.name} className="rounded-xl border border-primary-200/40 p-6">
-                  <h3 className="text-lg font-bold text-primary-900">{form.name}</h3>
-                  <p className="text-sm text-primary-700/70">{form.full}</p>
-                  <p className="mt-3 leading-relaxed text-primary-700/80">{form.purpose}</p>
-                  <p className="mt-3 text-sm font-semibold text-primary-900">When: {form.due}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-      )}
 
       {/* FAQs */}
       {service.faqs && (
