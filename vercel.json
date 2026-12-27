@@ -1,0 +1,10 @@
+{
+  "redirects": [
+    { "source": "/services/forensic-accounting-and-fraud-detection", "destination": "/services/forensic-accounting", "permanent": true },
+    { "source": "/services/internal-financial-controls-ifc", "destination": "/services/internal-financial-controls", "permanent": true },
+    { "source": "/services/book-keeping-accounting-services", "destination": "/services/book-keeping-accounting", "permanent": true }
+  ],
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}

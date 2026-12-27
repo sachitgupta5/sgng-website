@@ -24,7 +24,7 @@ const offices = [
   {
     name: 'New Delhi',
     badge: 'HQ',
-    address: 'A-15/32, LGF, Vasant Vihar, New Delhi - 110057',
+    address: 'LGF, V-15, Block V, Green Park, New Delhi - 110016',
   },
   {
     name: 'Jammu & Kashmir',

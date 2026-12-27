@@ -17,14 +17,14 @@ const quickLinks = [
 ];
 
 const serviceLinks = [
-  { name: "Business Setup Advisory", path: "/services" },
-  { name: "Taxation & Regulatory Services", path: "/services" },
-  { name: "Audit & Assurance Services", path: "/services" },
-  { name: "Forensic Accounting", path: "/services" },
-  { name: "GST Services", path: "/services" },
-  { name: "Internal Audit", path: "/services" },
-  { name: "Bookkeeping Services", path: "/services" },
-  { name: "Startup Services", path: "/services" },
+  { name: "Business Setup Advisory", path: "/services/business-setup-advisory" },
+  { name: "Taxation & Regulatory Services", path: "/services/taxation-regulatory-services" },
+  { name: "Audit & Assurance Services", path: "/services/audit-assurance-services" },
+  { name: "Forensic Accounting", path: "/services/forensic-accounting" },
+  { name: "GST Services", path: "/services/gst-related-services" },
+  { name: "Internal Audit", path: "/services/internal-audit" },
+  { name: "Bookkeeping Services", path: "/services/book-keeping-accounting" },
+  { name: "Startup Services", path: "/services/startup-services" },
 ];
 
 const industryLinks = [
@@ -130,9 +130,9 @@ function Footer() {
               <li className="flex items-start gap-3 text-sm text-primary-100/60">
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-accent-500" />
                 <span>
-                  A-15/32, LGF, Vasant Vihar,
+                  LGF, V-15, Block V, Green Park,
                   <br />
-                  New Delhi - 110057
+                  New Delhi - 110016
                 </span>
               </li>
 
