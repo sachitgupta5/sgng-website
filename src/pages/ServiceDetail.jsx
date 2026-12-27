@@ -6,25 +6,25 @@ const serviceData = {
   'cam-audit': {
     title: 'Common Area Maintenance (CAM) Audit',
     ctaName: 'your CAM audit',
-    metaTitle: 'CAM Audit Services in India for Landlords, Tenants & RWAs',
+    metaTitle: 'CAM Audit Services for Business Centres, Malls & RWAs',
     metaDescription:
-      'Common Area Maintenance (CAM) audit by Chartered Accountants: cost verification, tenant apportionment, reconciliation and reporting for malls, offices and societies.',
+      'Common Area Maintenance (CAM) audit by Chartered Accountants: cost verification, apportionment, reconciliation and reporting for corporate business centres, retail malls and RWAs.',
     tagline: 'Independent verification of common area costs, apportionment and recoveries.',
     overview:
-      'A CAM audit checks whether the common area maintenance charges billed to occupants match the costs actually incurred and the terms of the lease or maintenance agreement. We work with property owners, facility managers, tenants and resident associations to verify costs, test how they are shared, and report the result clearly.',
+      'A CAM audit checks whether the common area maintenance charges billed to occupants match the costs actually incurred and the terms of the lease or maintenance agreement. We work with corporate business centres, retail malls and resident welfare associations (RWAs) to verify costs, test how they are shared, and report the result clearly.',
     sections: [
       { heading: 'Cost Verification', items: ['Vouching of CAM expenses to invoices and contracts', 'Review of housekeeping, security and facility management costs', 'Electricity, diesel generator and HVAC cost checks', 'Identification of capital or excluded items charged to CAM'] },
       { heading: 'Apportionment Review', items: ['Verification of leasable and occupied area', 'Recalculation of each occupant’s share', 'Treatment of vacant units', 'Review of caps, exclusions and management fees'] },
       { heading: 'Reconciliation', items: ['Budgeted against actual CAM cost', 'Advance collections against final charge', 'Year-end surplus or shortfall per occupant', 'GST treatment and input tax credit review'] },
       { heading: 'Vendor & Contract Review', items: ['Contract rates against amounts billed', 'Manpower deployment against attendance records', 'Service-level and penalty clauses', 'Procurement and approval controls'] },
       { heading: 'Reporting', items: ['Statement of CAM expenditure', 'Apportionment statements by occupant', 'Independent accountant’s report', 'Observations and recommended corrections'] },
-      { heading: 'Who We Work With', items: ['Malls and retail centres', 'Office and business parks', 'Industrial and warehousing parks', 'Tenants, housing societies and RWAs'] },
+      { heading: 'Who We Work With', items: ['Corporate business centres', 'Retail malls', 'Resident welfare associations (RWAs)'] },
     ],
     faqs: [
       { q: 'What is a CAM audit?', a: 'It is an independent review of common area maintenance charges. It checks that the costs are genuine, allowed by the agreement, and shared correctly between occupants.' },
       { q: 'Is a CAM audit mandatory?', a: 'The requirement generally comes from the lease or maintenance agreement rather than from a specific law. Many agreements give occupants a right to audited CAM statements, so the wording of yours should be checked first.' },
       { q: 'What documents are needed?', a: 'Usually the lease or maintenance agreements, area statement, CAM ledger, vendor contracts and invoices, utility bills, and the CAM invoices raised on occupants.' },
-      { q: 'Can a tenant ask for a CAM audit?', a: 'Yes, where the lease gives an audit or inspection right. Without one, a tenant can still ask the landlord for supporting details or a jointly agreed review.' },
+      { q: 'Who do you carry out CAM audits for?', a: 'Corporate business centres, retail malls and resident welfare associations (RWAs). We do not take up CAM audits for individual landlords.' },
     ],
   },
   'fema-rbi-compliance': {
