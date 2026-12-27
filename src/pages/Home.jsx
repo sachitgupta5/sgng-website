@@ -42,6 +42,7 @@ const stats = [
 
 const services = [
   { icon: Building, title: "CAM Audit", slug: "cam-audit" },
+  { icon: FileText, title: "CAM Charges: GST & TDS Guide", slug: "cam-charges-gst-tds" },
   { icon: Landmark, title: "FEMA & RBI Compliance", slug: "fema-rbi-compliance" },
   { icon: Globe2, title: "International Business Setup", slug: "international-business-setup" },
   { icon: Building2,     title: "Business Setup Advisory",               slug: "business-setup-advisory"         },

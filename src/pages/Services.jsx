@@ -28,6 +28,12 @@ const services = [
     description: 'Verification of common area maintenance costs, apportionment and recoveries.',
   },
   {
+    title: 'CAM Charges: GST & TDS Guide',
+    slug: 'cam-charges-gst-tds',
+    icon: FileText,
+    description: 'How CAM charges are calculated, with GST, TDS and SAC code explained.',
+  },
+  {
     title: 'FEMA & RBI Compliance',
     slug: 'fema-rbi-compliance',
     icon: Landmark,

@@ -10,6 +10,16 @@ function setAttr(selector, attr, value) {
   if (el) el.setAttribute(attr, value);
 }
 
+function setCanonical(url) {
+  let el = document.querySelector('link[rel="canonical"]');
+  if (!el) {
+    el = document.createElement("link");
+    el.setAttribute("rel", "canonical");
+    document.head.appendChild(el);
+  }
+  el.setAttribute("href", url);
+}
+
 export default function usePageMeta(title, description, { noindex = false } = {}) {
   const { pathname } = useLocation();
 
@@ -19,7 +29,7 @@ export default function usePageMeta(title, description, { noindex = false } = {}
     const url = `${SITE}${path}`;
 
     document.title = fullTitle;
-    setAttr('link[rel="canonical"]', "href", url);
+    setCanonical(url);
     setAttr('meta[property="og:url"]', "content", url);
     setAttr('meta[property="og:title"]', "content", fullTitle);
     setAttr('meta[name="twitter:title"]', "content", fullTitle);

@@ -28,6 +28,7 @@ const industryLinks = [
 
 const serviceLinks = [
   ["CAM Audit", "cam-audit"],
+  ["CAM Charges: GST & TDS Guide", "cam-charges-gst-tds"],
   ["FEMA & RBI Compliance", "fema-rbi-compliance"],
   ["International Business Setup", "international-business-setup"],
   ["Business Setup Advisory", "business-setup-advisory"],

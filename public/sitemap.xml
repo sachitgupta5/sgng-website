@@ -16,6 +16,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.sgng.in/services/cam-charges-gst-tds</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.sgng.in/services/fema-rbi-compliance</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
