@@ -54,15 +54,15 @@ const serviceData = {
   'international-business-setup': {
     title: 'International Business Setup',
     ctaName: 'setting up your business abroad',
-    metaTitle: 'International Business Setup from India: UAE, UK, USA, Singapore',
+    metaTitle: 'International Business Setup: UAE, UK, USA, Singapore, Australia',
     metaDescription:
-      'Set up a company in the UAE, UK, USA or Singapore from India, with entity choice, incorporation, ODI and FEMA reporting, tax and annual compliance handled together.',
+      'Set up a company in the UAE, UK, USA, Singapore or Australia from India, with entity choice, incorporation, ODI and FEMA reporting, tax and annual compliance handled together.',
     tagline: 'Set up abroad with the overseas and Indian compliance planned together.',
     overview:
       'Forming a company overseas is only half the work for an Indian business. The investment must also follow India’s overseas investment rules, and the structure must hold up for tax in both countries. We plan the entity, the funding route and the reporting together before any money leaves India.',
     link: { to: '/international-desk', label: 'Compare company formation in the UK, USA, Dubai and Singapore' },
     sections: [
-      { heading: 'Choosing Country & Structure', items: ['Comparison of suitable jurisdictions', 'Subsidiary, branch or LLC', 'Holding company structure', 'Free zone or mainland in the UAE'] },
+      { heading: 'Choosing Country & Structure', items: ['Comparison of the UAE, UK, USA, Singapore and Australia', 'Subsidiary, branch or LLC', 'Holding company structure', 'Free zone or mainland in the UAE'] },
       { heading: 'Incorporation', items: ['Name approval and registration', 'Company charter and shareholder documents', 'Coordination with local agents', 'Bank account documentation'] },
       { heading: 'Indian ODI & FEMA Steps', items: ['Check on whether, and how much, you can invest abroad', 'Form FC: reporting the investment to RBI through your bank', 'UIN: the RBI number needed before money is sent', 'APR: yearly report on how the overseas company performed'] },
       { heading: 'Cross-Border Tax', items: ['Tax treaty (DTAA) review: avoiding tax on the same income twice', 'Place of management review: whether the overseas company could be taxed in India', 'Transfer pricing: fair pricing between your Indian and overseas companies', 'Reporting foreign assets in your Indian tax return'] },
