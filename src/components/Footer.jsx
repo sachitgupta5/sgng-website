@@ -17,6 +17,9 @@ const quickLinks = [
 ];
 
 const serviceLinks = [
+  { name: "CAM Audit", path: "/services/cam-audit" },
+  { name: "FEMA & RBI Compliance", path: "/services/fema-rbi-compliance" },
+  { name: "International Business Setup", path: "/services/international-business-setup" },
   { name: "Business Setup Advisory", path: "/services/business-setup-advisory" },
   { name: "Taxation & Regulatory Services", path: "/services/taxation-regulatory-services" },
   { name: "Audit & Assurance Services", path: "/services/audit-assurance-services" },
