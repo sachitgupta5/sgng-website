@@ -1,6 +1,9 @@
 import { Link } from 'react-router-dom';
 import usePageMeta from '../hooks/usePageMeta';
 import {
+  Building,
+  Landmark,
+  Globe2,
   Building2,
   ArrowRightLeft,
   FileText,
@@ -18,6 +21,24 @@ import {
 } from 'lucide-react';
 
 const services = [
+  {
+    title: 'CAM Audit',
+    slug: 'cam-audit',
+    icon: Building,
+    description: 'Verification of common area maintenance costs, apportionment and recoveries.',
+  },
+  {
+    title: 'FEMA & RBI Compliance',
+    slug: 'fema-rbi-compliance',
+    icon: Landmark,
+    description: 'FC-GPR, FC-TRS, FLA, ODI and APR reporting, and help with delayed filings.',
+  },
+  {
+    title: 'International Business Setup',
+    slug: 'international-business-setup',
+    icon: Globe2,
+    description: 'Company formation abroad with Indian ODI and FEMA steps planned together.',
+  },
   {
     title: 'Business Setup Advisory',
     slug: 'business-setup-advisory',

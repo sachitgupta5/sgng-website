@@ -27,6 +27,9 @@ const industryLinks = [
 }));
 
 const serviceLinks = [
+  ["CAM Audit", "cam-audit"],
+  ["FEMA & RBI Compliance", "fema-rbi-compliance"],
+  ["International Business Setup", "international-business-setup"],
   ["Business Setup Advisory", "business-setup-advisory"],
   ["Transaction Advisory", "transaction-advisory"],
   ["Taxation & Regulatory Services", "taxation-regulatory-services"],

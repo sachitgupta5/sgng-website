@@ -3,6 +3,80 @@ import { ArrowLeft, CheckCircle2, ArrowRight } from 'lucide-react';
 import usePageMeta from '../hooks/usePageMeta';
 
 const serviceData = {
+  'cam-audit': {
+    title: 'Common Area Maintenance (CAM) Audit',
+    ctaName: 'your CAM audit',
+    metaTitle: 'CAM Audit Services in India for Landlords, Tenants & RWAs',
+    metaDescription:
+      'Common Area Maintenance (CAM) audit by Chartered Accountants: cost verification, tenant apportionment, reconciliation and reporting for malls, offices and societies.',
+    tagline: 'Independent verification of common area costs, apportionment and recoveries.',
+    overview:
+      'A CAM audit checks whether the common area maintenance charges billed to occupants match the costs actually incurred and the terms of the lease or maintenance agreement. We work with property owners, facility managers, tenants and resident associations to verify costs, test how they are shared, and report the result clearly.',
+    sections: [
+      { heading: 'Cost Verification', items: ['Vouching of CAM expenses to invoices and contracts', 'Review of housekeeping, security and facility management costs', 'Electricity, diesel generator and HVAC cost checks', 'Identification of capital or excluded items charged to CAM'] },
+      { heading: 'Apportionment Review', items: ['Verification of leasable and occupied area', 'Recalculation of each occupant’s share', 'Treatment of vacant units', 'Review of caps, exclusions and management fees'] },
+      { heading: 'Reconciliation', items: ['Budgeted against actual CAM cost', 'Advance collections against final charge', 'Year-end surplus or shortfall per occupant', 'GST treatment and input tax credit review'] },
+      { heading: 'Vendor & Contract Review', items: ['Contract rates against amounts billed', 'Manpower deployment against attendance records', 'Service-level and penalty clauses', 'Procurement and approval controls'] },
+      { heading: 'Reporting', items: ['Statement of CAM expenditure', 'Apportionment statements by occupant', 'Independent accountant’s report', 'Observations and recommended corrections'] },
+      { heading: 'Who We Work With', items: ['Malls and retail centres', 'Office and business parks', 'Industrial and warehousing parks', 'Tenants, housing societies and RWAs'] },
+    ],
+    faqs: [
+      { q: 'What is a CAM audit?', a: 'It is an independent review of common area maintenance charges. It checks that the costs are genuine, allowed by the agreement, and shared correctly between occupants.' },
+      { q: 'Is a CAM audit mandatory?', a: 'The requirement generally comes from the lease or maintenance agreement rather than from a specific law. Many agreements give occupants a right to audited CAM statements, so the wording of yours should be checked first.' },
+      { q: 'What documents are needed?', a: 'Usually the lease or maintenance agreements, area statement, CAM ledger, vendor contracts and invoices, utility bills, and the CAM invoices raised on occupants.' },
+      { q: 'Can a tenant ask for a CAM audit?', a: 'Yes, where the lease gives an audit or inspection right. Without one, a tenant can still ask the landlord for supporting details or a jointly agreed review.' },
+    ],
+  },
+  'fema-rbi-compliance': {
+    title: 'FEMA & RBI Compliance',
+    ctaName: 'FEMA and RBI compliance',
+    metaTitle: 'FEMA & RBI Compliance Services in Delhi: FC-GPR, FLA, ODI',
+    metaDescription:
+      'FEMA and RBI compliance by Chartered Accountants in Green Park, New Delhi: FC-GPR, FC-TRS, FLA return, ODI and APR reporting, ECB, delayed filings and compounding.',
+    tagline: 'Foreign investment, overseas investment and RBI reporting, filed correctly and on time.',
+    overview:
+      'Money that moves into or out of India as investment or borrowing usually brings a reporting duty under the Foreign Exchange Management Act, 1999. We help companies, LLPs, investors and NRIs structure these transactions, complete the filings through their authorised dealer bank, and correct past delays.',
+    sections: [
+      { heading: 'Foreign Investment into India', items: ['Entry route and sectoral cap review', 'FC-GPR for issue of shares', 'FC-TRS for transfer of shares', 'Pricing and valuation requirements'] },
+      { heading: 'Overseas Investment from India', items: ['ODI and OPI classification', 'Form FC and UIN through the AD bank', 'Annual Performance Report (APR)', 'Step-down subsidiary review'] },
+      { heading: 'Annual & Periodic Returns', items: ['FLA return', 'APR for overseas entities', 'Compliance calendar for each entity', 'Downstream investment reporting (Form DI)'] },
+      { heading: 'Borrowing & Remittances', items: ['External commercial borrowing (ECB) reporting', 'Form 15CA and 15CB support', 'Liberalised Remittance Scheme advisory', 'Repatriation for NRIs'] },
+      { heading: 'Delays & Contraventions', items: ['Review of missed or incorrect filings', 'Late submission fee computation', 'Compounding applications', 'Replies to AD bank and RBI queries'] },
+      { heading: 'Who We Work With', items: ['Indian companies with foreign investors', 'Foreign companies with Indian subsidiaries', 'Startups raising funds from abroad', 'NRIs and resident individuals'] },
+    ],
+    faqs: [
+      { q: 'When must FC-GPR be filed?', a: 'Within 30 days of allotting shares or other equity instruments to a person resident outside India.' },
+      { q: 'When must FC-TRS be filed?', a: 'Within 60 days of the transfer of the equity instruments, or of the receipt or remittance of funds, whichever is earlier.' },
+      { q: 'What is the due date for the FLA return?', a: '15 July each year, for Indian entities with outstanding foreign investment or overseas investment as on 31 March.' },
+      { q: 'When is the Annual Performance Report due?', a: 'By 31 December each year, for Indian residents who hold overseas direct investment in a foreign entity.' },
+      { q: 'What if a filing was missed?', a: 'Many reporting delays can be regularised by filing late with a late submission fee. Other contraventions may need compounding. The right route depends on the facts and the length of the delay.' },
+    ],
+  },
+  'international-business-setup': {
+    title: 'International Business Setup',
+    ctaName: 'setting up your business abroad',
+    metaTitle: 'International Business Setup from India: UAE, UK, USA, Singapore',
+    metaDescription:
+      'Set up a company in the UAE, UK, USA or Singapore from India, with entity choice, incorporation, ODI and FEMA reporting, tax and annual compliance handled together.',
+    tagline: 'Set up abroad with the overseas and Indian compliance planned together.',
+    overview:
+      'Forming a company overseas is only half the work for an Indian business. The investment must also follow India’s overseas investment rules, and the structure must hold up for tax in both countries. We plan the entity, the funding route and the reporting together before any money leaves India.',
+    link: { to: '/international-desk', label: 'Compare company formation in the UK, USA, Dubai and Singapore' },
+    sections: [
+      { heading: 'Choosing Country & Structure', items: ['Comparison of suitable jurisdictions', 'Subsidiary, branch or LLC', 'Holding company structure', 'Free zone or mainland in the UAE'] },
+      { heading: 'Incorporation', items: ['Name approval and registration', 'Constitutional documents', 'Coordination with local agents', 'Bank account documentation'] },
+      { heading: 'Indian ODI & FEMA Steps', items: ['Eligibility and limit review', 'Form FC through the AD bank', 'UIN before remittance', 'Share certificate and APR follow-up'] },
+      { heading: 'Cross-Border Tax', items: ['DTAA review', 'Place of effective management risk', 'Transfer pricing between group entities', 'Foreign asset disclosure in Indian returns'] },
+      { heading: 'Ongoing Compliance', items: ['Bookkeeping and annual accounts', 'Local tax and VAT or GST returns', 'Annual filings with the local registry', 'Group reporting to the Indian parent'] },
+      { heading: 'Foreign Companies Entering India', items: ['Indian subsidiary incorporation', 'Branch, liaison or project office', 'FDI route and reporting', 'Tax and GST registrations'] },
+    ],
+    faqs: [
+      { q: 'Can an Indian company open a subsidiary abroad?', a: 'Yes, under the Foreign Exchange Management (Overseas Investment) Rules, 2022, subject to limits, permitted activities and reporting through an authorised dealer bank.' },
+      { q: 'Can a resident individual own a foreign company?', a: 'Yes, within the Liberalised Remittance Scheme limit and subject to the overseas investment rules. Extra restrictions apply to financial services and step-down subsidiaries.' },
+      { q: 'What should be done before sending money abroad?', a: 'Confirm that the activity and structure are permitted, then complete Form FC with the bank and obtain the UIN before the investment is remitted.' },
+      { q: 'Is there yearly reporting in India?', a: 'Usually yes. This includes the Annual Performance Report by 31 December, the FLA return by 15 July where applicable, and foreign asset disclosure in the income tax return.' },
+    ],
+  },
   'business-setup-advisory': {
     title: 'Business Setup Advisory',
     tagline: 'Expert guidance for company formation and regulatory approvals across India.',
@@ -723,7 +797,7 @@ const allSlugs = Object.keys(serviceData);
 export default function ServiceDetail() {
   const { slug } = useParams();
   const service = serviceData[slug];
-  usePageMeta(service?.title ?? "Service Not Found", service?.tagline, { noindex: !service });
+  usePageMeta(service?.metaTitle ?? service?.title ?? "Service Not Found", service?.metaDescription ?? service?.tagline, { noindex: !service });
 
   if (!service) {
     return (
@@ -779,6 +853,15 @@ export default function ServiceDetail() {
             <h2 className="font-serif text-3xl font-bold text-primary-900 sm:text-4xl">Overview</h2>
             <div className="mt-2 h-1 w-16 rounded bg-accent-500" />
             <p className="mt-6 text-lg leading-relaxed text-primary-700/80">{service.overview}</p>
+            {service.link && (
+              <Link
+                to={service.link.to}
+                className="mt-6 inline-flex items-center gap-2 font-semibold text-accent-600 hover:underline"
+              >
+                {service.link.label}
+                <ArrowRight className="h-4 w-4 shrink-0" />
+              </Link>
+            )}
           </div>
         </div>
       </section>
@@ -807,6 +890,26 @@ export default function ServiceDetail() {
           </div>
         </div>
       </section>
+
+      {/* FAQs */}
+      {service.faqs && (
+        <section className="bg-white py-12 sm:py-16">
+          <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
+            <h2 className="font-serif text-3xl font-bold text-primary-900 sm:text-4xl">
+              Frequently Asked Questions
+            </h2>
+            <div className="mt-2 h-1 w-16 rounded bg-accent-500" />
+            <dl className="mt-8 space-y-8">
+              {service.faqs.map(({ q, a }) => (
+                <div key={q}>
+                  <dt className="text-lg font-bold text-primary-900">{q}</dt>
+                  <dd className="mt-2 leading-relaxed text-primary-700/80">{a}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+        </section>
+      )}
 
       {/* Navigation */}
       <section className="border-t border-primary-200/30 bg-white py-10">
@@ -843,7 +946,7 @@ export default function ServiceDetail() {
             Ready to Get Started?
           </h2>
           <p className="mx-auto mt-4 max-w-xl text-primary-100/70">
-            Let our experts help you with {service.title.toLowerCase()}. Reach out today for a
+            Let our experts help you with {service.ctaName ?? service.title.toLowerCase()}. Reach out today for a
             consultation.
           </p>
           <Link
